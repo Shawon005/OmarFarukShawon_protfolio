@@ -19,6 +19,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className="scroll-smooth">
+      <meta name="google-site-verification" content="qq4n9LNdH2RufuCoTrhEmXmEFGpzscQbklRBbKKcelQ" />
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         {children}
       </body>
