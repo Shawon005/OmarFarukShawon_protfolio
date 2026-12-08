@@ -9,14 +9,14 @@ const projects = [
   {
     title: 'Raizan GLobal',
     description: 'A Saudi Arabia-based lifestyle store for premium perfumes, jewelry, and watches, built around an elegant and trustworthy shopping experience.',
-    image: '/raizan.png',
+    image: '/raizan.PNG',
     tech: ['Laravel', 'SQL', 'JavaScript', 'Bootstrap'],
     link: 'http://raizanglobal.com/',
   },
 {
     title: 'Holding Bazar',
     description: 'A Bangladesh-based lifestyle store for premium perfumes, jewelry, and watches, built around an elegant and trustworthy shopping experience.',
-    image: '/holding.png',
+    image: '/holding.PNG',
     tech: ['Laravel', 'SQL', 'JavaScript', 'Bootstrap'],
     link: 'https://holdingbazar.com/',
   },
