@@ -7,6 +7,21 @@ const navigation = ['home', 'about', 'skills', 'projects', 'contact'];
 
 const projects = [
   {
+    title: 'Raizan GLobal',
+    description: 'A Saudi Arabia-based lifestyle store for premium perfumes, jewelry, and watches, built around an elegant and trustworthy shopping experience.',
+    image: '/raizan.png',
+    tech: ['Laravel', 'SQL', 'JavaScript', 'Bootstrap'],
+    link: 'http://raizanglobal.com/',
+  },
+{
+    title: 'Holding Bazar',
+    description: 'A Bangladesh-based lifestyle store for premium perfumes, jewelry, and watches, built around an elegant and trustworthy shopping experience.',
+    image: '/holding.png',
+    tech: ['Laravel', 'SQL', 'JavaScript', 'Bootstrap'],
+    link: 'https://holdingbazar.com/',
+  },
+
+  {
     title: 'MoonFashionPT',
     description: 'A Portugal-based lifestyle store for premium perfumes, jewelry, and watches, built around an elegant and trustworthy shopping experience.',
     image: '/moon.png',
